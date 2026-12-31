@@ -1,0 +1,32 @@
+:root { --azul: #0b3d6e; --borde: #d6e2ef; --texto: #1d2433; --suave: #5a6478; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); line-height: 1.6; background: #f6f8fb; }
+header.top { background: var(--azul); color: #fff; padding: 14px 20px; }
+header.top a { color: #fff; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+nav.links { margin-top: 4px; font-size: .9rem; }
+nav.links a { color: #cfe0f2; font-weight: 400; margin-right: 14px; }
+main { max-width: 820px; margin: 0 auto; padding: 24px 20px 48px; background: #fff; }
+h1 { color: var(--azul); font-size: 1.8rem; line-height: 1.25; margin: 8px 0 4px; }
+h2 { color: var(--azul); font-size: 1.2rem; margin-top: 28px; padding-bottom: 4px; border-bottom: 2px solid var(--borde); }
+h3 { font-size: 1rem; margin: 18px 0 6px; }
+.meta { color: var(--suave); font-size: .9rem; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: .92rem; }
+th, td { border: 1px solid #cfd8e3; padding: 7px 8px; text-align: left; vertical-align: top; }
+th { background: #eef3f9; color: var(--azul); }
+.box { border: 1px solid #cfd8e3; border-radius: 8px; padding: 12px 16px; margin: 12px 0; background: #fafbfd; }
+.destacado { background: #fff4f2; border-color: #f2b8b0; }
+.btn { display: inline-block; background: #b3261e; color: #fff; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.btn.azul { background: var(--azul); }
+.ph { background: #fff1a8; padding: 0 3px; border-radius: 3px; font-weight: 600; }
+footer.pie { max-width: 820px; margin: 0 auto; padding: 16px 20px; color: var(--suave); font-size: .85rem; }
+@media print {
+  @page { size: A4; margin: 16mm 15mm; }
+  body { background: #fff; font-size: 10.3pt; }
+  header.top { background: #fff; color: var(--azul); border-bottom: 2px solid var(--azul); padding: 0 0 6px; }
+  header.top a { color: var(--azul); }
+  nav.links, .no-print { display: none; }
+  main { padding: 6px 0 0; max-width: none; }
+  h2 { page-break-after: avoid; }
+  tr, .box { page-break-inside: avoid; }
+  .btn { background: none; color: var(--azul); padding: 0; text-decoration: underline; }
+}
